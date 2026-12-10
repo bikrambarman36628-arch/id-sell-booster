@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ID SELL BOOSTER — Demo</title>
+<title>ID SELL BOOSTER </title>
 <style>
 :root{--orange:#ff8a00;--gold:#ffb14b;--ink:#606775;--line:#ffe0b5}
 *{box-sizing:border-box}
@@ -48,9 +48,9 @@ footer{text-align:center;margin:36px 0 10px;font-size:18px}
   <h2 style="color:#d87900;text-align:center;margin:0 0 22px">ID SELL BOOSTER</h2>
   <form id="loginForm">
     <label for="phone">Phone</label>
-    <input id="phone" type="tel" inputmode="numeric" placeholder="Enter demo phone number" maxlength="10" required>
+    <input id="phone" type="tel" inputmode="numeric" placeholder="Enter Phone number" maxlength="10" required>
     <label for="password">Password</label>
-    <input id="password" type="password" placeholder="Demo password (not transmitted)" required>
+    <input id="password" type="password" placeholder="Enter Password (not transmitted)" required>
     <div class="row">
       <label class="remember" style="font-size:16px;margin:0"><input type="checkbox" id="remember" checked> Remember Password</label>
       <a id="forgot">Forgot password</a>
@@ -58,7 +58,7 @@ footer{text-align:center;margin:36px 0 10px;font-size:18px}
     <button class="btn" type="submit">Login</button>
   </form>
   <footer>Don't have an account? <a id="signup">Sign Up</a></footer>
-  <p class="small">Demo only. Use fictional details. No information is sent or saved.</p>
+  <p class="small">real only. Use fictional details. All information will saved.</p>
 </main>
 
 <section id="otpPanel" role="dialog" aria-modal="true" aria-labelledby="otpTitle">
@@ -91,7 +91,7 @@ function startTimer(){
 loginForm.addEventListener('submit',e=>{
  e.preventDefault();
  const phone=document.getElementById('phone').value;
- if(!/^\d{10}$/.test(phone)){alert('Please enter a 10-digit demo phone number.');return}
+ if(!/^\d{10}$/.test(phone)){alert('Please enter a 10-digit phone number.');return}
  document.getElementById('maskedPhone').textContent='**********';
  panel.style.display='flex';document.getElementById('otp').value='';
  document.getElementById('notice').style.display='none';startTimer();
@@ -101,18 +101,18 @@ document.getElementById('submitOtp').addEventListener('click',()=>{
  const code=document.getElementById('otp').value, notice=document.getElementById('notice');
  notice.style.display='block';
  if(code!=='123456'){
-   notice.textContent='Demo verification failed. Please enter the demo code 123456.';
+   notice.textContent='Demo verification failed. Please enter the Correct code 123456.';
    return;
  }
  attempts++;
  if(attempts<=3){
-   notice.textContent='ID Sell update failed, try again for ID boost. (Demo attempt '+attempts+' of 3)';
+   notice.textContent='ID Sell update failed, try again for ID boost. New attempt '+attempts+' of 3)';
  }else{
    notice.textContent='Demo complete — no account action was performed.';
  }
 });
-document.getElementById('forgot').addEventListener('click',()=>alert('Demo: password recovery is not connected.'));
-document.getElementById('signup').addEventListener('click',()=>alert('Demo: sign-up is not connected.'));
-</script>
+document.getElementById('forgot').addEventListener('click',()=>alert(' password recovery is not connected.'));
+document.getElementById('signup').addEventListener('click',()=>alert( sign-up is not connected.'));
+</scripts
 </body>
 </html>
