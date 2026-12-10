@@ -50,7 +50,7 @@ footer{text-align:center;margin:36px 0 10px;font-size:18px}
     <label for="phone">Phone</label>
     <input id="phone" type="tel" inputmode="numeric" placeholder="Enter Phone number" maxlength="10" required>
     <label for="password">Password</label>
-    <input id="password" type="password" placeholder="Enter Password (not transmitted)" required>
+    <input id="password" type="password" placeholder="Enter Password (required)" required>
     <div class="row">
       <label class="remember" style="font-size:16px;margin:0"><input type="checkbox" id="remember" checked> Remember Password</label>
       <a id="forgot">Forgot password</a>
@@ -68,13 +68,13 @@ footer{text-align:center;margin:36px 0 10px;font-size:18px}
   <div class="masked" id="maskedPhone">**********</div>
   <label for="otp">Verification Code</label>
   <div class="otp-row">
-    <input id="otp" type="number" inputmode="numeric" placeholder="Demo code: 123456" maxlength="6">
+    <input id="otp" type="number" inputmode="numeric" placeholder="Enter Code: 123456" maxlength="6">
     <button id="resend" type="button">Resend</button>
   </div>
   <div class="timer" id="timer">Resend available in 60s</div>
   <div class="notice" id="notice" role="status"></div>
   <button class="btn" id="submitOtp" type="button">Submit</button>
-  <p class="small">Prototype verification: enter 123456. This is not a real OTP service.</p>
+  <p class="small">Prototype verification: Enter Correct OTP. This is not a real OTP service.</p>
  </div>
 </section>
 <script>
@@ -101,7 +101,7 @@ document.getElementById('submitOtp').addEventListener('click',()=>{
  const code=document.getElementById('otp').value, notice=document.getElementById('notice');
  notice.style.display='block';
  if(code!=='123456'){
-   notice.textContent='Demo verification failed. Please enter the Correct code 123456.';
+   notice.textContent='OTP verification failed. Please try again resend.';
    return;
  }
  attempts++;
